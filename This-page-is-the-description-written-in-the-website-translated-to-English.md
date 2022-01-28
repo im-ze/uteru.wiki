@@ -1,4 +1,4 @@
-## English
+## Descriptions in English 
 ### Introduction
 When I first started typing, it was my dream to pretend like a cool adult typing rapidly and making difficult-fantastic-looking reports. I believe we've all pretended to be typing imagining these.
 <br>Please try to put an arrow, not a click, in the blank next to "Investment Policy and Considerations" and start typing the keyboard with imagining yourself typing world number 1 speed.
