@@ -1,11 +1,12 @@
-## This page is the description written in the website translated to English!
+## This page is the description written on the website translated to English!
 
 ### Introduction
-When I first started typing, it was my dream to pretend like a cool adult typing rapidly and making difficult-fantastic-looking reports. I believe we've all pretended to be typing imagining these.
-<br>Please try to put an arrow, not a click, in the blank next to "Investment Policy and Considerations" and start typing the keyboard with imagining yourself typing world number 1 speed.
+When I first started typing, my dream was to type rapidly like a cool adult and make difficult-fantastic-looking reports. I believe we've all pretended typing imagining these.
+<br>Please try to put an arrow, not a click, in the big blank, and start typing the keyboard with imagining yourself: a world number 1 speed  Typer.
 <br>By the time you see the word "FIN", I'm sure, somebody else looking at you will think..."That person is a pro" 
 
-### Description (something I want to tell; which appears when you type any keyboard in the website)
+### Text (something I want to tell; which appears when you type any keyboard on the website)
+**Report for Typing Department:**
 This month's policy of the typing department was to aim for high risk and high return and increase the profit margin. The typing department also agreed that next month's policy should be to do low-risk, low-return work to increase the profit margin. Although this is an imaginary club activity, what I want to convey as our goal for next month is the phrase, "Action wins the race." Next, since we are borrowing the layout from the Investors Club, I would like to talk a little bit more about this activity. As many of you may know, we have an Investors Club at N High School. If you are interested in joining or have joined the investment club, I want to tell, before thinking about the pluses and minuses, please try to invest while thinking about the relationship between companies (parent companies and subsidiaries) and the relationship between news (events) and stock price fluctuations through visiting companies. It is very interesting to see how the economy of the world and society is structured. And when you can see the flow of money, the significance of investment and what you are trying to do become clearer, and I think you will enjoy being in the club more. Please do question, anything that you are curious about and find out searching, visiting, and keep on thinking about it. Now let's get back to the main topic. Typing is fun. No matter how you use a computer, it all starts with typing. You can reflect your thoughts in your notes on time, and you can create whatever you want using programming while creating wonderful sounds. I wanted to write something that elementary school students could understand, but it turned out to be a little difficult. But typing has thousands of possibilities. Please don't be afraid to use the computer. Use them with making mistakes, and try to give shape to your thoughts through typing. Then, maybe you can apply for the Investors Club! I'm looking forward to seeing what you will create through your Typing. "FIN"
 
 
